@@ -83,11 +83,9 @@
 			if(!L.rogue_sneaking && L.name != "Unknown")
 				recipient_choices += L
 
-	var/recipient_choice = input(src, "Pick a target?", "Subtle Emote") in recipient_choices
+	var/recipient_choice = tgui_input_list(src, "Pick a target?", "Subtle Emote", recipient_choices)
 	if(!recipient_choice)
 		return
-
-	mob.log_talk(msg, LOG_LOOC)
 
 	var/recipient_label
 	var/recipient_admin_label
@@ -104,6 +102,8 @@
 			recipient_admin_label = "[recipient_label] ([target.ckey])"
 		else
 			recipient_admin_label = recipient_label
+
+	mob.log_talk(msg, LOG_SUBTLE, tag = "SLOOC to [recipient_admin_label]")
 
 	var/admin_info = " ([s_ckey]) [ADMIN_FLW(S)]"
 	var/prefix_text = span_prefix("[pfx]:")
