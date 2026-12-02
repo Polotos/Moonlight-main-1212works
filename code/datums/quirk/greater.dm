@@ -8,7 +8,7 @@
 	desc = "My body yields to impact, spreading into a puddle before slowly reforming."
 	mechdesc = "After landing, you flatten into ooze and are knocked down. Prevents fall damage, but stuns you. The 'Acrobatic' virtue halves this stun time."
 	added_traits = list(TRAIT_AMORPHOUS_LANDING, TRAIT_NOFALLDAMAGE2)
-	allowed_species = list(/datum/species/ooze)
+	//allowed_species = list(/datum/species/ooze)
 	greater = TRUE
 	ui_fa_icon = "droplet"
 
@@ -29,7 +29,7 @@
 	name = "Wyld Metabolism"
 	desc = "Dendor's touch lies heavier upon me than most. I can eat things most would fail to stomach."
 	added_traits = list(TRAIT_WILD_EATER)
-	allowed_species = list(/datum/species/anthromorph, /datum/species/anthromorphsmall, /datum/species/lupian, /datum/species/tabaxi, /datum/species/akula, /datum/species/vulpkanin, /datum/species/elf/wood)
+	//allowed_species = list(/datum/species/anthromorph, /datum/species/anthromorphsmall, /datum/species/lupian, /datum/species/tabaxi, /datum/species/akula, /datum/species/vulpkanin, /datum/species/elf/wood)
 	greater = TRUE
 	ui_fa_icon = "drumstick-bite"
 
